@@ -1,0 +1,31 @@
+
+//instalaciones react
+iconos react
+https://react-icons.github.io/react-icons/
+
+Tarjetas
+npm install --force react-credit-cards
+
+formularios
+https://www.npmjs.com/package/formik
+npm i --force formik
+
+Cookies
+npm install --force  js-cookie
+
+Tipografia
+npm install @next/font
+npm install --force  sweetalert2
+ npm install --force axios
+fondos
+https://giphy.com/gifs/loop-flow-electric-KZFrf9JusXzmpnPsT6
+
+let list = document.querySelectorAll('.list');
+function activeLink(){
+    list.forEach((item)=>
+    item.classList.remove('active')
+    this.classList.add('active')
+    )
+}
+list.forEach((item)=>
+item.addEventListener('click', activeLink))
